@@ -1,5 +1,0 @@
-h1. Groonga wiki
-
-Welcome to the groonga wiki!
-* [[API documents]]
-* [[code snippets]]
