@@ -7,6 +7,7 @@
 * 正規表現のサポート
 * scorerの話
 * GRN_II_CURSOR_SET_MIN_ENABLEの説明
+* APIの非互換についても説明をいれておく
 
 ```
 ```
