@@ -1,3 +1,30 @@
+# 5.0.2 ja
+
+```
+3/29にGroonga 5.0.1をリリースしましたが、いくつか不具合があったため5.0.2
+をリリースしました。以下の変更内容に該当する方は更新をお願いします。
+
+  http://groonga.org/ja/blog/2015/03/31/release.html
+
+  * MessagePack 1.0.1をサポートしました。この対応でHomebrewでビルドでき
+    ない問題が解消されます。
+
+  * JSONPが動作していなかった不具合を修正しました。これはGroonga 4.1.1で
+    入った不具合で、この影響でGroonga Adminが動作していませんでした。
+
+  * Windowsのx86環境でクラッシュする不具合を修正しました。
+    [groonga-dev,03131]で報告してもらった問題です。
+    * http://sourceforge.jp/projects/groonga/lists/archive/dev/2015-March/003133.html
+
+  * libeditが正しく初期化されない不具合を修正しました。CentOS 7などの
+    環境でクラッシュする問題が解消されます。
+
+それぞれの環境毎のインストール方法はこちらを見てください。
+  http://groonga.org/ja/docs/install.html
+
+何か気になったことがあれば、フィードバックをよろしくお願いします。
+```
+
 # 5.0.1 en
 
 ```
