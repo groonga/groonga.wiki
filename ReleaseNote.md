@@ -1,3 +1,27 @@
+# 5.0.2 en
+
+```
+Groonga 5.0.2 has been released. It's a bug fix release of 5.0.1.
+  http://groonga.org/docs/news.html#release-5-0-2
+
+Install: http://groonga.org/docs/install.html
+Charcteristics:  http://groonga.org/docs/characteristic.html
+
+## Changes
+
+  * Supported MessagePack 1.0.1. It fixes the build error on Homebrew.
+
+  * Fixed a regression bug that JSONP doesn't work. It was introduced
+    in Groonga 4.1.1. Groonga Admin doesn't work by the bug.
+
+  * [windows] Fixed a bug that crash on x86 for Groonga 5.0.1.
+
+  * Fixed a crash bug that libedit is not properly initialized. The
+    problem is fixed in the environment such as CentOS 7.
+
+We welcome your feedback!
+```
+
 # 5.0.2 ja
 
 ```
