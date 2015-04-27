@@ -1,3 +1,9 @@
+# 5.0.3 en
+
+# 5.0.3 ja
+
+* Debian 8.0(jessie)やUbuntu 15.04(Vivid Vervet)のサポートについて触れる
+
 # 5.0.2 en
 
 ```
