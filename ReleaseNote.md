@@ -1,5 +1,6 @@
 # 5.0.3 en
 
+```
 Groonga 5.0.3 has been released!
   http://groonga.org/docs/news.html#release-5-0-3
 
@@ -26,6 +27,7 @@ See the documents how to installation:
   http://groonga.org/ja/docs/install/ubuntu.html
 
 ## [dump] Improved output and supported output customization
+```
 
 # 5.0.3 ja
 
