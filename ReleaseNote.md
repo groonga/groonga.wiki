@@ -58,8 +58,8 @@ key size is 64KiB - 1 (65,535Byte).
 Supported log rotation as an experimental feature.
 
 This feature is disabled by default. You can specify threshold for log
-rotate Log file is rotated when log file size is larger than or equals to
-the threshold by the following options:
+rotation. Log file is rotated when log file size is larger than or equals
+to the threshold by the following options:
 
   * groonga.log
     * --log-rotate-threshold-size <threshold>
