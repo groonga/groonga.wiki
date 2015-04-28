@@ -44,8 +44,10 @@ or not as follows:
 
 ## Increased max key size and supported to cache for long query
 
-The cache key is the processed query. The query may not be cached
-because too long query is not used to key.  So far the query more than
+The cache key is used to distinct for the processed query. In the
+previous versions, the query may not be cached
+because there is a limitation that too long query is not used as the
+cache key.  So far the query more than
 4KiB (4,096Byte) is not cached because the max key size is 4KiB.
 
 In this release, the query more than 4KiB is cached because the max
