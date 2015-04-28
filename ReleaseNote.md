@@ -28,8 +28,8 @@ See the documents how to installation:
 
 ## [dump] Improved output and supported output customization
 
-The output of the dump command improves, so the problem solved that can't
-restore the dump.
+The output of the dump command was improved, so the problem was solved that can't
+restore database from the dump.
 
 And, it can specify output by options:
 
@@ -37,7 +37,7 @@ And, it can specify output by options:
   * `--dump_records <Yes (default) or no>`
   * `--dump_indexes <Yes (default) or no>`
 
-Also, it was newly also support dump of plugins. It also specifies output
+Also, it was newly also supported dump of plugins. It also specifies output
 or not as follows:
 
   * `--dump_plugins <Yes (default) or no>`
