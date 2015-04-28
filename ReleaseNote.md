@@ -42,6 +42,18 @@ or not as follows:
 
   * `--dump_plugins <Yes (default) or no>`
 
+## Increased max key size and supported to cache for long query
+
+The cache key is the processed query. The query may not be cahced
+because too long query is not used to key.  So far the query more than
+4KiB (4,096Byte) is not cached because the max key size is 4KiB.
+
+In this release, the query more than 4KiB (4096Byte) is cached
+because the max key size is 64KiB - 1 (65,535Byte).
+
+## [experimental] Supported log rotation
+
+TODO
 ```
 
 # 5.0.3 ja
