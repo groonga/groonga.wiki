@@ -1,5 +1,32 @@
 # 5.0.3 en
 
+Groonga 5.0.3 has been released!
+  http://groonga.org/docs/news.html#release-5-0-3
+
+Install: http://groonga.org/docs/install.html
+Charcteristics:  http://groonga.org/docs/characteristic.html
+
+There are following the topics in this release.
+
+* Supported Debian 8.0 (Jessie) and Ubuntu 15.04 (Vivid Vervet)
+* [dump] Improved output and supported output customization
+* Increased max key size and supported to cache for long query
+* [experimental] Supported log rotation
+
+# Topics
+
+## Supported Debian 8.0 (Jessie) and Ubuntu 15.04 (Vivid Vervet)
+
+Supported Debian 8.0 (Jessie) and Ubuntu 15.04 (Vivid Vervet) that
+they are released in this month.
+
+See the documents how to installation:
+
+  http://groonga.org/ja/docs/install/debian.html
+  http://groonga.org/ja/docs/install/ubuntu.html
+
+## [dump] Improved output and supported output customization
+
 # 5.0.3 ja
 
 * Debian 8.0(jessie)やUbuntu 15.04(Vivid Vervet)のサポートについて触れる
