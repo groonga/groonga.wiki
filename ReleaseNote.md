@@ -33,14 +33,14 @@ restore database from the dump.
 
 And, it can specify output by options:
 
-  * `--dump_schema <Yes (default) or no>`
-  * `--dump_records <Yes (default) or no>`
-  * `--dump_indexes <Yes (default) or no>`
+  * `--dump_schema <yes (default) or no>`
+  * `--dump_records <yes (default) or no>`
+  * `--dump_indexes <yes (default) or no>`
 
 Also, it was newly also supported dump of plugins. It also specifies output
 or not as follows:
 
-  * `--dump_plugins <Yes (default) or no>`
+  * `--dump_plugins <yes (default) or no>`
 
 ## Increased max key size and supported to cache for long query
 
