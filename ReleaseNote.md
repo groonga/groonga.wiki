@@ -99,7 +99,7 @@ In this release, Groonga resolves above issue. You can search by token which is
 
 * メーリングリストの投稿先がかわりました
 * インデックス更新中にクラッシュする不具合を修正
-* TokenTrigramでも強制前方一致検索できるようになりました
+* 2文字以下の文字をTokenTrigramを使っていても検索できるようになりました
 
 filter関係の機能を強化したり、まれにクラッシュする不具合が修正されているので
 アップグレードをおすすめします。
