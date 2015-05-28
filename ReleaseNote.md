@@ -9,9 +9,77 @@ Charcteristics:  http://groonga.org/docs/characteristic.html
 
 There are following the topics in this release.
 
-* 
+* Fixed crash bug which is caused by double free
+* Supported to search by 2 or less character even though TokenTrigram is used
+
+## Fixed crash bug which is caused by double free
+
+If Groonga database is accessed from multiple process or multiple threads, and
+when these process or threads update or refer to indexes, Groonga suddenly
+crashes by double free memory.
+
+In this release, above bug is fixed.
+Upgrade to this new release to avoid Groonga crash bug.
+
+## Supported to search by 2 or less character even though TokenTrigram
+
+In the previous versions, there is a well known case that you can search by one character
+even though you use TokenBigram because Groonga specially supports it.
+
+But there was the issue that you can not search token which is less than 3 characters
+if TokenTrigram is used.
+
+In this release, Groonga resolves above issue. You can search by token which is
+2 or less character even though TokenTrigram is used.
 
 # Topics
+
+  * [mruby] Changed to use inspect to show meaningful error message for error value.
+  * [mruby] Supported Groonga::Bulk#inspect to inspect bulk content.
+  * [mruby] Supported Bulk#value to extract the value of record from bulk content.
+  * [mruby] Supported estimating size for reference_column == record_id in logical_range_filter.
+    In above case, it can be searched more effectively.
+  * [sub_filter] Supported index column as scope parameter.
+  * [Script syntax] Described clearly about numerical value. [GitHub groonga/groonga.org#16]
+    [Suggested by Hiroyuki Sato]
+  * [select] Supported accessing other table's record in filter.
+    You can use --filter 'OTHER_TABLE[KEY].COLUMN' for example.
+  * [select] Supported operator as table key.
+    You can use --filter 'OTHER_TABLE["SOME STRING" + "ANOTHER STRING"].COLUMN'" for example.
+  * [example] Used Ruby 2.0 or later API in script for converting dictionary data.
+  * Changed to show error message about invalid type of keys about table.
+  * [doc] Fixed link from sourceforge.jp to osdn.me or osdn.jp about mailing list preference page.
+    SourceForge.JP is marked as obsoleted because of branding issue since May 11, 2015.
+  * [tokenize] Added force_prefix. [Patch by Naoya Murakami]
+  * Supported force prefix search when unmatured token is 2 characters or more. [Patch by Naoya Murakami]
+  
+### Fixes
+
+  * Fixed a crash bug when empty key is specified for drilldown[label].keys.
+  * Fixed a bug that the return value of grn_parse_query_flags is not properly checked.
+    [GitHub#336] [Reported by Hiroaki Nakamura]
+  * Fixed a build error on some BSD systems. They doesn't have "-i" option for sed.
+  * Fixed a build error on Solaris. It is changed to initialize by sizeof(msghdr) in memset()
+    because msg_control, msg_controllen and msg_flags doesn't exist on Solaris by default.
+  * [Tokenizers] Fixed a typo. [GitHub#338] [Reported by Hiroyuki Sato]
+  * [Output] Fixed markup. [GitHub groonga/groonga.org#17] [Reported by Hiroyuki Sato]
+  * Reduced getenv() in each grn_ii_cursor_set_min(). This fixes performance regression on Windows.
+  * Fixed a build error on OpenBSD. [groonga-dev,03255] [Reported by fbnteqr]
+  * [groonga-httpd] Fixed a bug that same message is logged.
+  * Fixed a crash bug which is caused by double free memory.
+  * Fixed a memory leak. It's occurred when --match_columns and --query are used for non indexed
+    text field and text fields have a value that isn't bulk embeddable.
+    Normally, 32byte over size text isn't bulk embeddable, so this bug doesn't affect to the case
+    if only small text less than 32byte are stored.
+  * [Tokenizers] [TokenRegexp] Fixed a bug that it can't be searched correctly when query contains
+    characters which are treated as blank character. For example, the newline - "\n" is typical one.
+  
+### Thanks
+
+  * Hiroaki Nakamura
+  * Hiroyuki Sato
+  * Naoya Murakami
+  * fbnteqr
 ```
 
 # 5.0.4 ja
@@ -57,24 +125,16 @@ filter関係の機能を強化したり、まれにクラッシュする不具�
 発生しにくいとはいえ、突然Groongaがクラッシュしてしまうことのないように
 アップグレードをおすすめします。
 
-## TokenTrigramでも強制前方一致検索できるようになりました
+## 2文字以下の文字をTokenTrigramを使っていても検索できるようになりました
 
-これまで、TokenBigramの場合には1文字のクエリに対して、前方一致検索を強制することで、
-特に何も指定することなく、よりそれらしい結果を返すようになっていました。
-(Bigramだとトークンは2文字なので、前方一致検索することでマッチする)
+これまで、TokenBigramの場合には1文字のクエリであっても、検索できるように
+なっていました。(Groonga側でうまく検索できるようにしている)
 
-ただし、このようにしてそれらしい結果を返す仕組みはBigramが前提で、TokenTrigramといった
+ただし、それらしい結果を返す仕組みはTokenBigramが前提で、TokenTrigramといった
 トークナイザーのことを考慮していませんでした。
 
-今回のリリースでは、前方一致検索を強制する条件をみなおすことで、
-それらトークナイザーでも、よりそれらしい結果を返すようになりました。
-例えば以下のようなケースでヒットしなかったのが解消できます。
-
-うまくヒットしなかった例(TokenTrigram):
-
-  クエリ：文章 -> [文章/章]
-  本文：文章です -> [文章で/章です/です/す]
-  "文章" というトークンは存在しないため前方一致が必要だが、これまでは対応していなかった
+今回のリリースでは、TokenTrigramを使っていても2文字以下のクエリで検索できるように
+なりました。
 
 ## 変更点
 
