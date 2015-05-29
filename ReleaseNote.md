@@ -73,6 +73,7 @@ In this release, Groonga resolves above issue. You can search by token which is
     if only small text less than 32byte are stored.
   * [Tokenizers] [TokenRegexp] Fixed a bug that it can't be searched correctly when query contains
     characters which are treated as blank character. For example, the newline - "\n" is typical one.
+    If you are using TokenRegexp, you need to re-create the index.
   
 ### Thanks
 
