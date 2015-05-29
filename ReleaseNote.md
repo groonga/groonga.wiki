@@ -115,6 +115,9 @@ filter関係の機能を強化したり、まれにクラッシュする不具�
 
   http://osdn.jp/projects/groonga/lists/archive/dev/
 
+なお、当面の間は旧アドレスも使うことができます。詳細は以下のURLをご覧ください。
+http://osdn.jp/projects/sourceforge/news/24941
+
 ## インデックス更新/参照中にクラッシュする不具合を修正
 
 複数のプロセスないしスレッドからGroongaにアクセスしていることに加え
