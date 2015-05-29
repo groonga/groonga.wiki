@@ -59,7 +59,7 @@ If you are using TokenRegexp, you need to re-create the index.
     SourceForge.JP is marked as obsoleted because of branding issue since May 11, 2015.
   * [tokenize] Added force_prefix. [Patch by Naoya Murakami]
   * Supported force prefix search when unmatured token is 2 characters or more. [Patch by Naoya Murakami]
-  * [deb][rpm] Added service file for Systemd to groonga-httpd and groonga-server-gqtp packages.
+  * [deb] Added service file for Systemd into groonga-httpd and groonga-server-gqtp packages.
   
 ### Fixes
 
@@ -190,7 +190,7 @@ TokenRegexpトークナイザーを使っている場合はインデックスの
   * 2文字以上のトークンに対しても前方一致検索を強制できるようにしました。
     TokenBigramで1文字トークンであっても強制前方一致検索することでうまく検索できる仕組みを
     TokenTrigram等でも適用できるようになりました。 [GitHub#341] [村上さんがパッチ提供]
-  * [deb][rpm] groonga-httpdとgroonga-server-gqtpのパッケージにSystemd用serviceファイルを追加しました。
+  * [deb] groonga-httpdとgroonga-server-gqtpのパッケージにSystemd用serviceファイルを追加しました。
 
 ### 修正
 
