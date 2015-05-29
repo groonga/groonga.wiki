@@ -118,6 +118,11 @@ filter関係の機能を強化したり、まれにクラッシュする不具�
   http://osdn.jp/projects/groonga/lists/archive/dev/
 
 なお、当面の間は旧アドレスも使うことができます。詳細は以下のURLをご覧ください。
+
+ニュース: サイト名称変更に伴うURL、ドメインの変更についてのお知らせ - OSDN運営・管理 - OSDN
+http://osdn.jp/projects/sourceforge/news/24923
+
+ニュース: メーリングリスト移行の際の変更詳細 - OSDN運営・管理 - OSDN
 http://osdn.jp/projects/sourceforge/news/24941
 
 ## インデックス更新/参照中にクラッシュする不具合を修正
