@@ -152,9 +152,9 @@ filter関係の機能を強化したり、まれにクラッシュする不具�
   * [スクリプト構文] 数値に関する記述をよりわかりやすくしました。
     [GitHub groonga/groonga.org#16] [佐藤さんが提案]
   * [select] Select対象でない他のテーブルのレコードをフィルタに指定できるようになりました。
-    --filter 'OHTER_TABLE[KEY].COLUMN' といったようにフィルタで指定できます。
+    --filter 'OTHER_TABLE[KEY].COLUMN' といったようにフィルタで指定できます。
   * [select] テーブルのキーでオペレータを指定できるようになりました。 
-    --filter 'OHTER_TABLE["SOME STRING" + "ANOTHER STRING"] というように
+    --filter 'OTHER_TABLE["SOME STRING" + "ANOTHER STRING"] というように
     キーを連結した文字列として指定することができます。
   * [example] Ruby 2.0以降のAPIを辞書の変換スクリプトで使うようにしました。
   * テーブルのキーの型が正しくないときにエラーメッセージを表示するようにしました。
@@ -166,10 +166,10 @@ filter関係の機能を強化したり、まれにクラッシュする不具�
 
 ### 修正
 
-  * 空のキーが drilldown[label].keys.に指定されるとクラッシュする不具合を修正しました。
+  * 空のキーが drilldown[label].keys に指定されるとクラッシュする不具合を修正しました。
   * grn_parse_query_flags の返り値を適切にチェックしていないのを修正しました。 
     [GitHub#336] [Hiroaki Nakamuraさんが報告]
-  * BSD系でビルドエラーになる不具合を修正しました。sedに "-i" オプションがないためエラーになっていました。
+  * いくつかのBSD系でビルドエラーになる不具合を修正しました。sedに "-i" オプションがないためエラーになっていました。
   * Solarisでビルドエラーになる不具合を修正しました。memset() にて sizeof(msghdr)
     だけ初期化するようにしました。これは Solarisでは msg_control や msg_controllen
     msg_flags、が存在しないためです。
