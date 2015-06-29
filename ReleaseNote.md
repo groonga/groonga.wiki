@@ -1,3 +1,89 @@
+# 5.0.5 en
+
+* 来月へのメモ
+  * Wikiはコミットメールが流れないしあまり見てもらえないので、先にblogroongaの記事を書いてからこちらに移すのがいいかもしれない。
+
+```
+Groonga 5.0.5 has been released!
+  http://groonga.org/docs/news.html#release-5-0-5
+
+Install: http://groonga.org/docs/install.html
+Charcteristics:  http://groonga.org/docs/characteristic.html
+
+
+There is no big change on this release, but this release ships with a few improvements. For example, it is 
+improvement of the error messages.
+
+It makes easy to identify a cause of problem.
+
+## About an outputting method of the log
+
+It is not a function added by this release, but we want to introduce an outputting method of the log of Groonga.
+
+Please refer to `--help` and the reference manual of each command for the outputting method of the log.
+
+* [7.1. Executables](http://groonga.org/docs/reference/executables.html)
+* [7.18. Log](http://groonga.org/docs/reference/log.html)
+
+For example, with groonga executable command:
+
+  % groonga --log-path PATH --query-log-path PATH ... DB_PATH
+
+A concrete example:
+
+  % groonga --log-path groonga.log --query-log-path query.log -n /tmp/test.db
+
+## Changes
+
+### Improvements
+
+* Show correct error information such as NoSuchFileOrDirectory when opening a database.
+* Don't set the default logger path for library use.
+
+  * It's backward incompatible change. But it will not effect to many users.
+  * Server use (groonga command, Mroonga, PGroonga and so on) users can get
+    log by default. In server use, developers set up log in their software.
+  * Most library use (Rroonga, groonga-gobject and so on) users couldn't get
+    log by default with earlier versions. The default log path is system
+    path such as /var/log/groonga/groonga.log. It's not writable for normal
+    users.
+
+* [windows] Show error information when memory isn't enough on failing `CreateFileMapping()`.
+* [tokenize] Updated example to show new "force_prefix" value.
+  This value is added since 5.0.4.
+* [windows] Show error information when disk has any problem (disk full and so on) on failing `FlushViewOfFile()`.
+* [API] Added `grn_obj_flush()`.
+* [API] Added `grn_obj_flush_recursive()`.
+* [io_flush] Added. It flushes memory mapped data to disk.
+  Usually memory data automatically flush by an OS, but you can explicitly flush with
+  this command.
+* [mruby] Binded `grn_obj_remove()` to Object#remove.
+* [mruby] Binded `grn_table_delete()` and `grn_table_delete_by_id()` to Table#delete.
+* [logical_table_remove`] Added.
+* [logical_select] Added. `--filter` is only supported for now.
+* [cmake] Supported embedded MeCab tokenizer.
+* [logical_count] Supported month and day mixed shards.
+  In the same month, month shard must have earlier records rather than day
+  shards in the same month. For example::
+
+    XXX_201506   <- includes only 2015-06-01 and 2015-06-02 records
+    XXX_20150603 <- includes only 2015-06-03 records
+    XXX_20150604 <- includes only 2015-06-04 records
+
+### Fixes
+
+* Fixed wrong macro to include netinet/in.h.
+  [GitHub#348] [Reported by OBATA Akio]
+* [rpm][groonga-httpd] Fixed failing restart.
+  [GitHub#351] [Patch by jacob16bit]
+
+### Thanks
+
+* OBATA Akio
+* jacob16bit
+
+```
+
 # 5.0.5 ja
 
 ```
