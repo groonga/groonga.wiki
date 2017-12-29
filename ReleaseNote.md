@@ -506,3 +506,5 @@ The rightmost value is the result of index_column_source_records.
 
 
 Groonga 7.1.0リリース (2017-12-29) http://groonga.org/ja/blog/2017/12/29/groonga-7.1.0.html … 今回のリリースではWindows版において応答サイズが大きいケースでのパフォーマンスが向上しています。例えば、応答サイズが100MBを超える場合には、約100倍速くなります。
+
+Groonga 7.1.0 has been released (2017-12-29) http://groonga.org/en/blog/2017/12/29/groonga-7.1.0.html … … In this release, It improves performance for large output case on Windows.For example, it causes 100x faster for 100MB over output.
