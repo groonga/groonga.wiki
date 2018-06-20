@@ -1,6 +1,8 @@
 ```
 x.x.xをリリースする。
 
+手順: http://groonga.org/ja/docs/contribution/development/release.html
+
 - [ ] NEWS
   - [ ] newsの更新
   - [ ] newsの翻訳
