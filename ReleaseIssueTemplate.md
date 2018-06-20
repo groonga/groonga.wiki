@@ -6,7 +6,7 @@ guide: http://groonga.org/ja/docs/contribution/development/release.html (Japanes
 - [ ] NEWS
   - [ ] Update news
   - [ ] Translate news
-- [ ] Release Note for Mailing lists
+- [ ] Prepare Release Note for Mailing lists
   - [ ] English
   - [ ] Japanese
 - [ ] Update documentation
