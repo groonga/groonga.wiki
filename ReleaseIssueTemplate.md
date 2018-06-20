@@ -20,7 +20,7 @@ guide: http://groonga.org/ja/docs/contribution/development/release.html (Japanes
   - [ ] Ubuntu (launchpad)
   - [ ] CentOS
   - [ ] Windows
-- [ ] Upload documentation for groonga.org
+- [ ] Upload documentation for http://groonga.org
 - [ ] Blog
   - [ ] English
   - [ ] Japanese
