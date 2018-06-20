@@ -2,9 +2,9 @@
 
 Welcome to the Groonga Wiki!
 
-* [[Memo]]
+* [[Memo]] (Japanese)
 
-## For Developers
+## For Developers (Japanese)
 
 * [[ReleaseNote]] (draft)
 * [[ReleaseIssueTemplate]]
