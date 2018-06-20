@@ -14,7 +14,7 @@ guide: http://groonga.org/ja/docs/contribution/development/release.html (Japanes
   - [ ] Translate (Update .po)
 - [ ] Check Travis CI https://travis-ci.org/groonga/groonga
 - [ ] Tagging
-- [ ] Upload source archive (.tar.gz)
+- [ ] Upload source archives (.tar.gz、.zip)
 - [ ] Upload packages
   - [ ] Debian
   - [ ] Ubuntu (launchpad)
