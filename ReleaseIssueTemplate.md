@@ -21,7 +21,7 @@ guide: http://groonga.org/ja/docs/contribution/development/release.html (Japanes
   - [ ] CentOS
   - [ ] Windows
 - [ ] Upload documentation for http://groonga.org
-- [ ] Blog
+- [ ] Blog https://github.com/groonga/groonga.org
   - [ ] English
   - [ ] Japanese
 - [ ] Announce
