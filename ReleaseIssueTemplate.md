@@ -13,7 +13,7 @@ guide: http://groonga.org/ja/docs/contribution/development/release.html (Japanes
   - [ ] Update .rst
   - [ ] Translate (Update .po)
 - [ ] Upload documentation for groonga.org
-- [ ] Check Travis CI
+- [ ] Check Travis CI https://travis-ci.org/groonga/groonga
 - [ ] Tagging
 - [ ] Upload source archive (.tar.gz)
 - [ ] Upload packages
