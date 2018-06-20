@@ -4,7 +4,7 @@ Welcome to the Groonga Wiki!
 
 * [[Memo]] (Japanese)
 
-## For Developers (Japanese)
+## For Maintaners (Japanese)
 
 * [[ReleaseNote]] (draft)
 * [[ReleaseIssueTemplate]]
