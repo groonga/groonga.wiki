@@ -1,32 +1,32 @@
 ```
-x.x.xをリリースする。
+We plan to release X.X.X around 29th of this month.
 
-手順: http://groonga.org/ja/docs/contribution/development/release.html
+guide: http://groonga.org/ja/docs/contribution/development/release.html (Japanese)
 
 - [ ] NEWS
-  - [ ] newsの更新
-  - [ ] newsの翻訳
-- [ ] メーリングリスト用にリリースノートを書く
-  - [ ] 英語
-  - [ ] 日本語
-- [ ] ドキュメントの更新
-  - [ ] rstの更新
-  - [ ] poを翻訳
-- [ ] ドキュメントのアップロード
-- [ ] Travis CIの確認
-- [ ] タグ打ち
-- [ ] ソースアップロード
-- [ ] パッケージのアップロード
+  - [ ] Update news
+  - [ ] Translate news
+- [ ] Release Note for Mailing lists
+  - [ ] English
+  - [ ] Japanese
+- [ ] Update documentation
+  - [ ] Update .rst
+  - [ ] Translate (Update .po)
+- [ ] Upload documentation for groonga.org
+- [ ] Check Travis CI
+- [ ] Tagging
+- [ ] Upload source archive (.tar.gz)
+- [ ] Upload packages
   - [ ] Debian
   - [ ] Ubuntu (launchpad)
   - [ ] CentOS
   - [ ] Windows
-- [ ] ブログエントリを書く
-  - [ ] 英語
-  - [ ] 日本語
-- [ ] リリースアナウンス
-  - [ ] groonga-dev
-  - [ ] groonga-talk
-  - [ ] Twitter
-  - [ ] Facebook
+- [ ] Blog
+  - [ ] English
+  - [ ] Japanese
+- [ ] Announce
+  - [ ] groonga-dev (Japanese)
+  - [ ] groonga-talk (English)
+  - [ ] Twitter (Japanese/English)
+  - [ ] Facebook (Japanese/English)
 ```
