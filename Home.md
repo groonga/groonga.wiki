@@ -8,4 +8,4 @@ Welcome to the Groonga Wiki!
 
 * [[ReleaseNote]] (draft)
 * [[ReleaseIssueTemplate]]
-* [[Release Memo]]
+* [[ReleaseTips]]
