@@ -3,7 +3,7 @@
 ### 一つ前のタグ以降のコミットの1行目をリスト化して挿入
 
 ```
-:r! git log -p --reverse $(git tag | tail -1).. --pretty=\%s | sed -e 's/^/* /'
+:r! git log --reverse $(git tag | tail -1).. --pretty=\%s | sed -e 's/^/* /'
 ```
 
 ### .rstのリアルタイムプレビュー
