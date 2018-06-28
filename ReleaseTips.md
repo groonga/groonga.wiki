@@ -1,9 +1,9 @@
 ## For Vimmer
 
-### news作成の便利かもコマンド
+### 一つ前のタグ以降のコミットの1行目をリスト化して挿入
 
 ```
-:r! git log --reverse v8.01.. --pretty=\%s | sed -e 's/^/* /'
+:r! git log -p --reverse $(git tag | tail -1).. --pretty=\%s | sed -e 's/^/* /'
 ```
 
 ### .rstのリアルタイムプレビュー
