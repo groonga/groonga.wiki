@@ -29,4 +29,6 @@ guide: http://groonga.org/ja/docs/contribution/development/release.html (Japanes
   - [ ] groonga-talk (English)
   - [ ] Twitter (Japanese/English)
   - [ ] Facebook (Japanese/English)
+
+the previous release: #857
 ```
