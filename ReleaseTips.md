@@ -6,6 +6,12 @@
 :r! git log --reverse $(git tag | tail -1).. --pretty=\%s | sed -e 's/^/* /'
 ```
 
+空行つき:
+
+```
+:r! git log --reverse $(git tag | tail -1).. --pretty=\%s | sed -e 's/^/\n* /'
+```
+
 ### .rstのリアルタイムプレビュー
 
 https://github.com/clear-code/vim.d/commit/d4fceab903d384891c3069d8a39acaa4c5557704
