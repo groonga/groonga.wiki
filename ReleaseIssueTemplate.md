@@ -6,9 +6,15 @@ guide: http://groonga.org/ja/docs/contribution/development/release.html (Japanes
 - [ ] NEWS
   - [ ] Update news
   - [ ] Translate news
-- [ ] Prepare Release Note for Mailing lists
-  - [ ] English
-  - [ ] Japanese
+- [ ] Prepare announcement text
+  - [ ] Blog https://github.com/groonga/groonga.org
+    - [ ] English
+    - [ ] Japanese
+  - [ ] Announce
+    - [ ] groonga-dev (Japanese)
+    - [ ] groonga-talk (English)
+    - [ ] Twitter (Japanese/English)
+    - [ ] Facebook (Japanese/English)
 - [ ] Update documentation
   - [ ] Update .rst
   - [ ] Translate (Update .po)
