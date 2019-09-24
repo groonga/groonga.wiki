@@ -38,7 +38,4 @@ guide: http://groonga.org/ja/docs/contribution/development/release.html (Japanes
 
 the previous release: #XXX
 
-* 
-Use dpkg-dev < 1.19.3 to upload source package for launchpad PPA. (Note that it fails to upload on current debian/sid)
-
 ```
