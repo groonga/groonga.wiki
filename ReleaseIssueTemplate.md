@@ -24,6 +24,7 @@ guide: http://groonga.org/ja/docs/contribution/development/release.html (Japanes
 - [ ] Upload packages
   - [ ] Debian
   - [ ] Ubuntu (launchpad)
+  - [ ] AlmaLinux
   - [ ] CentOS
   - [ ] Windows
 - [ ] Upload documentation for http://groonga.org
